@@ -2,7 +2,7 @@ The Nerves core team consists of maintainers and frequent contributors to the co
 
 + General chat: #nerves in the elixir-lang slack
 + Deep technical discussions/release coordination: #nerves-dev in the elixir-lang slack
-+ Stand-up call: Every other Friday at 11 AM EST/EDT. Go to https://zoom.us/j/227672823 a little before 11 AM.
++ Stand-up call: Every other Friday at 11 AM EST/EDT. Go to https://zoom.us/j/227672823 a little before 11 AM. If you'd like a calendar invite, DM @fhunleth on the elixir-lang slack.
 + [Nerves Radar](https://github.com/orgs/nerves-project/projects/1)
 
 
