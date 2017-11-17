@@ -3,7 +3,6 @@ This page is for capturing notes about what was discussed in our core team stand
 # 2017-11-17
 
 Frank:
-* Looking at conman as an alternative to nerves_network
 * Merged the WebEngine patches into nerves_system_br that aren't yet in a buildroot release itself
 * Amos King is working with Schneider Electric to open-source some of their nerves_network stuff
 
