@@ -1,5 +1,31 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2017-12-01
+
+## Frank Hunleth
+* SmartRent is going to sponsor the update/device management server work
+* The specs are being defined, work will probably start in Jan
+* Need to figure out if log-collection and crash reporting is part of the update server
+* Working on an update letter to donors about recent Nerves work
+* Looking forward to having hardware test lab set up for CI
+
+## Tim Mecklem
+* Looks like there is a path forward for `fwup` on Windows using WSL
+* Planning on a blog post initially, maybe a mix-integrated solution following
+* Will need to figure out the gadget serial/network integration with Windows
+
+## Greg Mefford
+* Updating the `nerves_neopixel` library for `rpi0` and RGBW support
+* Identified and helped fix a few bugs with Justin Schneck with the Nerves plugin for Distillery
+* Working on training materials for LoneStar (using `picam`)
+
+## Connor Rigby
+* Working on some checks for the Linux kernel configs
+* Playing with firmware management server a little - seems like it won't be too hard on the back-end, mostly UI
+* Chris Cote and Greg have volunteered to help with the front-end, suggest using Elm
+* Tim Mecklem says that some Gaslighters have volunteered to help with front-end and design
+* Keeping up with Amos King's `nerves_network` work
+
 # 2017-11-17
 
 Frank:
