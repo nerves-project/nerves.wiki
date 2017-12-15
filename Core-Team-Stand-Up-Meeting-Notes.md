@@ -13,6 +13,7 @@ This page is for capturing notes about what was discussed in our core team stand
 * Need to clean some things up still with how the new firmwares get downloaded and tested
 * Working on getting WebEngine things working for Kiosk systems
 * Have a way for a system to have a preferred platform to build under because WebEngine has some path-length issues.
+* Motion to rename `Bootloader` to `Shoehorn - get your boot on` - everyone agrees. 😄 
 
 ## Greg Mefford
 * Focused on training materials for Lone Star
