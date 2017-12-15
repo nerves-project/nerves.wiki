@@ -1,5 +1,30 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2017-12-15
+
+## Frank Hunleth
+* Working on hardware-in-the-loop test infrastructure this week
+* Mostly working now, planning to wrap up the docs and publish a blog post
+* Hardware testing and ability to revert failed firmware
+
+## Justin Schneck
+* Hardware test uses Bootloader to detect test firmware failures and revert without bricking the device
+* On every commit to a system, it will post back the test results to the GitHub commit
+* Need to clean some things up still with how the new firmwares get downloaded and tested
+* Working on getting WebEngine things working for Kiosk systems
+* Have a way for a system to have a preferred platform to build under because WebEngine has some path-length issues.
+
+## Greg Mefford
+* Focused on training materials for Lone Star
+* Fixing some rough edges based on going through some training exercises (e.g. the Nerves System Shell docs)
+* Thinking about making Docker the standard for Nerves System Shell both Linux and non-Linux hosts
+
+## Jeff Smith
+* Mostly real work stuff on Le Tote's Kiosk system
+* Working with `erlexec`, which is really nice for `Port` management
+* Thinking about how to use it as a generic way to use this as a daemon-management system from within Nerves
+* Working on some `picam` features (e.g. motion vectors)
+
 # 2017-12-01
 
 ## Frank Hunleth
