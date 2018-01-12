@@ -1,5 +1,23 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-01-12
+
+## Frank Hunleth & Justin Schneck
+* Working to put out new system and toolchain releases primarily for:
+  * Easier support for reverting back to old images (not as big a deal as expected)
+  * Fix the bug where if you download the artifacts and they stop mid-way, to try again instead of getting stuck
+  * Running into issues with changing functionality in the `nerves_bootstrap` archive, and trying to decide the best path forward
+
+## Connor Rigby
+* Wrote some blog posts and answered a lot of questions in Slack ❤️ 
+
+## Greg Mefford
+* Nearly ready to release a new version of `nerves_neopixel`, which is backwards-incompatible but has support for a lot of new features for drawing on a matrix using a C port with a simple ASCII interface.
+
+## Amos King
+* Working on IPv6 support for Nerves at work
+* Thinking a lot about testing in hardware
+
 # 2017-12-15
 
 ## Frank Hunleth
