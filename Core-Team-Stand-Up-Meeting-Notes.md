@@ -1,5 +1,49 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-01-26
+
+## Frank Hunleth
+* Presentation tomorrow, so not a lot of Nerves work, just helping with the things Justin's working on.
+
+## Justin Schneck
+
+* Working on changes to the Nerves compiler infrastructure and a Nerves `0.9.0` release.
+* Seeing the light at the end of the tunnel on a Nerves `1.0.0-rc1` release.
+* We've moved the network operations to `mix deps.get` so it doesn't download artifacts during `mix compile` time.
+* There's some community effort around supporting BeagleBone PRU compiler using the Nerves Platform behavior, which is neat that we were able to support that kind of extension. Frank has concerns that we can discuss separately.
+
+## Tim Mecklem
+
+* Went down the rabbit hole of Windows USB gadget support. Currently kind of stuck on some `sysfs` stuff.
+* More interest in Nerves generated at Code Mash. Hosted an open-space to walk people through getting started in 20 minutes.
+* LoneStar ElixirConf keynote coming up. Also, stickers for the Nerves training!
+
+## Chris Coté
+
+* Consulting on a Nerves-based product
+* Working on a "kitting system" to sync up unique firmwares, compiling Arduino firmware, flashing SD cards with certificates and encryption keys, device registration back-end, etc. https://github.com/rosetta-home/kitting_system
+* Working on a `mqtt`-based system to syncing data to a cloud server (metrics, pictures, etc.)
+* Talk accepted at Code BEAM SF (March 14-15), talking about Firmata library.
+
+## Greg Mefford
+
+* LoneStar Training prep
+* `syslog` and `kmsg` log collection RFC/PR
+* `zbar` library for barcode-scanning from a JPEG image
+* Planning a PR to add annotation support to the `picam` library
+
+## Jeff Smith
+
+* Working on USB printing at work from Nerves
+* Experimenting with a "comcast" library to simulate network failures we see at work
+
+## Connor Rigby
+
+* Added conditional features to the Nerves linter
+* Working on a Nerves-based joystick library
+* Working on a wrapper around `conman` to try to deal with some network issues, especially with `hostapd`
+* Started working on a PowerPC compiler, but unlikely to do much more with it
+
 # 2018-01-12
 
 ## Frank Hunleth & Justin Schneck
