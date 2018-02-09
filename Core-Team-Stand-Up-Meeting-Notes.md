@@ -1,5 +1,25 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-02-09
+
+## Frank Hunleth
+* Working on circular logger with Justin, it's much better than the `console` backend
+* Going to be publishing a small shim (called `shimmy`) for containing ports or daemons to properly close them if the BEAM shuts them down
+* SmartRent has started working on the firmware management server (intended to be open-source, but not yet)
+
+## Chris Coté
+* Still pushing through the kitting system, still pretty specific to our product (with Arduino firmwares, etc.)
+* Busy getting it out the door now, so will have to make it more general-purpose
+* Planning to push Nerves at CODEBEAM SF: lots of IoT but not Nerves.
+
+## Greg Mefford
+* Prepping for LoneStar ElixirConf training
+* Working on several `Picam` PRs
+
+## Justin Schneck
+* Justin is working on `host` tools infrastructure to support things like `rust` and `pru` compilers (probably the last "major" feature before 1.0)
+* Beefed up the tests to cover the `host` tools.
+
 # 2018-01-26
 
 ## Frank Hunleth
