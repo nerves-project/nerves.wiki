@@ -1,5 +1,31 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-03-09
+
+## Justin Schneck
+
+* Working on lots of little features that are helpful for commercial environments:
+  * Artifact sites can pass headers and query params (e.g. for authorization headers)
+  * Adding ssh client with agent forwarding to the Docker image for `nerves_system_br`
+  * Troubleshooting issues with RingLogger causing BEAM issues on x86_64 when log volume is high
+* Finishing up issues for Nerves 1.0
+* Experimenting with Distillery option to allow a configuration provider that allows `config.exs` to be loaded at runtime.
+  * There's an issue with `Shoehorn` with applications being loaded as `temporary`
+  * Working on an option to allow `Applications` to set their `start_permanence`
+  * As an interim step, 
+
+## Frank Hunleth
+
+* Cleaning things up with lots of little PRs
+* Firmware management server is in progress
+  * Nothing to share yet
+  * People can get in touch if they want to get involved
+
+## Greg Mefford
+
+* People enjoyed LoneStar Nerves training
+* ElixirConf US training CFP just opened, so let's talk about strategy for that
+
 # 2018-02-09
 
 ## Frank Hunleth
