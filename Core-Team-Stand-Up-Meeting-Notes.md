@@ -16,8 +16,8 @@ This page is for capturing notes about what was discussed in our core team stand
 
 * Nerves Network updates
 * Kind of involved with the Shoehorn discussion.
-   * Forked SQLite library from Erlang to Elixir.
-* Don't really need much Ecto in SQLite, so just using it without Ecto.
+* Forked SQLite library from Erlang to Elixir.
+   * Don't really need much Ecto in SQLite, so just using it without Ecto.
 * Want to keep working on fwup GUI.
 
 ## Greg Mefford
