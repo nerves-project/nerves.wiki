@@ -1,5 +1,30 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-03-23
+
+## Frank Hunleth
+
+* Another Nerves RC release with lots of little changes. Getting closer to a real release.
+* Mainly just need documentation and small bugfixes.
+
+## Justin Schneck
+
+* System Registry update with fixes for decoupling producers and consumers to make them asynchronous.
+* (Had to take a call and missed some notes 😅)
+
+## Connor Rigby
+
+* (Had to take a call and missed some notes 😅)
+* Forked SQLite library from Erlang to Elixir.
+* Don't really need much Ecto in SQLite, so just using it without Ecto.
+* Want to keep working on fwup GUI.
+
+## Greg Mefford
+
+* Submitted a training proposal (with Tim Mecklem) for ElixirConf US.
+* Same curriculum as I used for Lone Star (but with some more polish).
+* Want to ensure that the training works on Windows as well, if at all possible.
+
 # 2018-03-09
 
 ## Justin Schneck
