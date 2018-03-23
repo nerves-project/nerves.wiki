@@ -14,8 +14,9 @@ This page is for capturing notes about what was discussed in our core team stand
 
 ## Connor Rigby
 
-* (Had to take a call and missed some notes 😅)
-* Forked SQLite library from Erlang to Elixir.
+* Nerves Network updates
+* Kind of involved with the Shoehorn discussion.
+   * Forked SQLite library from Erlang to Elixir.
 * Don't really need much Ecto in SQLite, so just using it without Ecto.
 * Want to keep working on fwup GUI.
 
