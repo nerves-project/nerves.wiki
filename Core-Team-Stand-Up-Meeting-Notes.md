@@ -1,5 +1,27 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-04-06
+
+## Frank Hunleth
+
+* Working on training for ElixirConf EU
+* Plans to get Nerves 1.0 finally released afterword
+* Got contacted for Nerves training in Sweden - going to forward to Greg and Justin
+
+## Tim Mecklem
+
+* Working on an Elixir consulting project for Gaslight, with a focus on open-source and community involvement 🎉
+* Hoping to get more time to contribute back to Nerves issues on GH as well
+
+## Greg Mefford
+
+* Got contacted about Nerves training in ElixirConf Asia 2019 (not sure which country this will be in)
+
+## Justin Schneck
+
+* Improving the aesthetics and boot performance of the kiosk systems
+* Submitted a training for Nerves training based on the kiosk platform
+
 # 2018-03-23
 
 ## Frank Hunleth
