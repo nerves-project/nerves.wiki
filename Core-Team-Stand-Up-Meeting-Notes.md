@@ -1,5 +1,33 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-04-20
+
+## Frank Hunleth
+
+* ElixirConf EU done! 🎉
+* Focusing on Nerves 1.0 stuff
+* New `nerves_system_br`
+* Working on updating all the systems
+* Lots of little changes to `RingLogger`
+* For now, we don't support Windows in Nerves 1.0
+
+## Greg Mefford
+
+* Talking about Nerves training at Code BEAM Stockholm, but not firmed up yet
+
+## Justin Schneck
+
+* Just back from ElixirConf EU
+* Working on training prep for ElixirConf US
+* Working on Nerves Reloader (formerly known as Reactor)
+* Trying to work down the time it takes `mix firmware` to run
+* Wanting to get more into working on the firmware update server
+
+## Connor Rigby
+
+* Finished moving! 🎉
+* Working on some `nerves_network` stuff, mostly maintenance
+
 # 2018-04-06
 
 ## Frank Hunleth
