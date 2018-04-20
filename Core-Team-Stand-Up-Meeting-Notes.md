@@ -14,6 +14,7 @@ This page is for capturing notes about what was discussed in our core team stand
 ## Greg Mefford
 
 * Talking about Nerves training at Code BEAM Stockholm, but not firmed up yet
+* Going to update `nerves_examples` to show how to start a project with `nerves_init_gadget` and pare back anything using non-core Nerves project repos
 
 ## Justin Schneck
 
