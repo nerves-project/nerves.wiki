@@ -1,5 +1,27 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-05-04
+
+## Frank Hunleth
+
+* Nerves 1.0 is a thing. :tada:
+* NIF code for ElixirCircuits organization (formerly ElixirALE) is working - need more attention
+
+## Greg Mefford
+
+* Nerves training at Code BEAM Stockholm is happening
+* Looking at an overhaul of `nerves_wpa_supplicant`'s API.
+
+## Justin Schneck
+
+* Just Nerves 1.0 and getting various systems updated
+
+## Connor Rigby
+
+* Made some progress on Windows support for configfs, mainly for `rpi0`
+* Planning to make some progress on networking this week
+* Need to work together on how to make a smooth transition path if we need to break APIs
+
 # 2018-04-20
 
 ## Frank Hunleth
