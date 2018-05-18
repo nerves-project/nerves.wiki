@@ -1,5 +1,46 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-05-18
+
+# Tim Mecklem
+
+* Working on a branch for multiple WiFi SSID support and Windows support
+* Working on a thing internally for RingLogger messages over Phoenix Channels, might be able to contribute some/all of it as OSS
+
+# Greg Mefford
+
+* Working on training and a talk for Code BEAM STO.
+* Looking at nerves_networking, nerves_wpa_supplicant
+
+# Connor Rigby
+
+* Thinking about Windows support as a side effect of wanting USB mass storage support
+* Building a configfs project separate from nerves_runtime, involving lots of shelling out, so trying to make that better.
+* Working on nerves_networking and nerves_wpa_supplicant
+
+# Paulo Gonzalez
+
+* Recently wrote a stellar blog post 🌟
+* Excited to join the community and help out
+* Interested in keeping the Slack community going the way it is, and also ramp up the participation on Elixir Forum
+
+# Justin Schneck
+
+* Working with SmartRent on the firmware update server to support device connections to the server using websockets and client certificates.
+
+# Team discussion about how to handle the Elixir forum
+
+* The Slack community is really great for real-time support
+* The forum already exists and people are going to post Nerves-related things there under the tag whether or not we have a dedicated sub-site
+* It could be another great avenue for posting small updates and push people to our documentation
+* A forum is a great place to contribute asynchronously if that's how your personal schedule allows
+* We can link from Slack to a forum answer, but we should optimize for solving the documentation problem that caused them to have a question
+* We should use these as indicators to improve the documentation
+* Funnel questions/problems from Slack to Forum to Docs organically and/or intentionally
+* Paulo has volunteered specifically to keep us honest and start to seed content from Slack to Forum
+* It would be good to get in the habit of posting about new releases of all the Nerves organization projects, potentially with some automation based on change logs, so people have better visibility into the many things we're working on.
+* Decision is to work with the Elixir Forum to get the Nerves sub-site set up and commit to being as active there as we can be.
+
 # 2018-05-04
 
 ## Frank Hunleth
