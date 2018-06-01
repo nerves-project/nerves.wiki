@@ -1,5 +1,38 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-06-01
+
+## Justin Schneck
+
+* Working on Nerves Hub and building excitement on it
+* Currently working on an (sbroker)[https://github.com/fishcakez/sbroker] based Process Pool broker to be able to use sequential port numbers.
+* Nerves Hub work pushed some changes into systems, so prepping all the systems for an update.
+* Want to get the shoehorn PR in as well
+
+## Frank Hunleth
+
+* Working to get serial number support in for systems so that node and network names can take advantage of it. Solves the problem of many nerves devices on a network all trying to use nerves.local
+* Want to get linux 4.14 in a system update soon, will probably take a couple of weeks to shake things out and make sure we have all the right configuration.
+* BBB system needs a change to fix device tree overlays
+
+## Connor Rigby
+
+* Working hard with Frank to come up with a good API for interacting with network layer
+* Interacting regularly with people on the elixirforum.com Nerves section. Great job!
+
+## Tim Mecklem
+
+* Testing the firmware.push PR on Windows and Mac, focusing on that in the short term
+* Multi SSID still in flight but secondary on priority
+* Focusing on responding to new posts on elixirforum.com to make it a responsive environment so people feel they can trust it as an outlet for support
+
+## Areas of support
+
+There are a couple of areas where some help would move things forward and alleviate Frank and Justin's backlog
+
+* Linux kernel 4.14 updates for Raspberry Pi and BBB systems
+* Parser for network status updates - see Frank for details
+
 # 2018-05-18
 
 # Tim Mecklem
