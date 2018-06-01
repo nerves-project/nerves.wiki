@@ -5,7 +5,7 @@ This page is for capturing notes about what was discussed in our core team stand
 ## Justin Schneck
 
 * Working on Nerves Hub and building excitement on it
-* Currently working on an (sbroker)[https://github.com/fishcakez/sbroker] based Process Pool broker to be able to use sequential port numbers.
+* Currently working on an [sbroker](https://github.com/fishcakez/sbroker) based Process Pool broker to be able to use sequential port numbers.
 * Nerves Hub work pushed some changes into systems, so prepping all the systems for an update.
 * Want to get the shoehorn PR in as well
 
