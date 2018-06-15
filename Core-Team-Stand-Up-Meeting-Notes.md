@@ -1,5 +1,39 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-06-15
+
+## Justin Schneck
+
+* Pushing out updates to the various systems
+* Discussed deprecating qemu-arm system due to difficulty to support emulator/slow builds
+* Updates to circle processes
+  * Long build times, were using the caching system incorrectly since it’s write once
+  * Worked on pushing to S3 and/or using Circle CI artifact API
+* Planning to help Frank as much as possible for kernel updates to Raspberry Pi, then bring those forward to the kiosk systems to potentially address LAN driver issues
+
+## Connor Rigby
+
+* Working on network stuff, heading down the “replace the Elixir code with standard ifup/ifdown code” route
+* Testing Beaglebone PRU stuff
+
+## Frank Hunleth
+
+* Pushed the Beaglebone PRU stuff
+* fwup 1.2 released and on homebrew
+* Mostly time spent recently on project management on nerves-hub
+* Writing a blog post for serial numbers and how to provision numbers, looking for a review today
+
+## Tim Mecklem
+
+* Nerves PR review and testing for WSL firmware burn
+* Windows support coming along with the various pieces contributed by Connor and the wsl PR
+* Digging in to nbtty and waiting for gadget serial device to appear
+
+## Greg Mefford
+
+* Working with Tim on the Windows support
+* Need to get dhcp server working for training to avoid link local pain
+
 # 2018-06-01
 
 ## Justin Schneck
