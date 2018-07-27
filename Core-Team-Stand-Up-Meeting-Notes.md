@@ -1,5 +1,30 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-07-27
+
+## Justin Schneck
+
+* Elixir 1.7 updates with Connor, making sure we have backwards-compatibility on Shoehorn and Nerves, relating to Distillery. Waiting on a Distillery update with some fixes.
+* Dabbling with Canadian Cross toolchains and running into issues. Giving up.
+
+## Greg Mefford
+
+* Working on USB Gadget support options - main problem currently seems to be on Linux, both network interfaces are detected but only one works, so it warns.
+
+## Frank Hunleth
+
+* Toolchain frustration with compiling on OSX, mostly postponing for now.
+* Working on a `nerves_system_br` update to allow QT apps to compile outside of the Nerves system build. This is really useful for example on the kiosk system.
+* Linux kernel updates to BBB in use at SmartRent.
+* Working with Connor on some Linux kernel config linter. Found some best-practice changes that we should change in our systems.
+* SmartRent is working on an update to RingLogger to allow better filtering per-level, etc. Need to look into the Logger-related changes in Elixir 1.7 to see if that changes anything.
+
+## Tim Mecklem
+
+* Working on better support for building custom systems on Windows
+* WSL thinks it's Linux, so it messes up the Docker build platform integration
+* Fighting against Docker/WSL integration. It's complicated.
+
 # 2018-06-15
 
 ## Justin Schneck
