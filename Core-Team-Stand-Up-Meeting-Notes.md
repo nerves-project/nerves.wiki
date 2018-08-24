@@ -1,5 +1,29 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-08-24
+
+## Greg Mefford
+
+* Working on ConfigFS-based USB gadget devices, in order to better support Windows hosts
+* Splitting up a bunch of changes into smaller separate PRs for `nerves_init_gadget`
+* Prepping for ElixirConf training
+
+## Justin Schneck
+
+* Released provisioning stuff to support Nerves Hub demo
+* Send out email instructions on Monday for training prep
+* Prepping for keynote
+
+## Frank Hunleth
+
+* Working on a simple DHCP server
+* Prepping for ElixirConf
+
+## Connor Rigby
+
+* Nothing in particular to report pre-ElixirConf
+* Hoping to dedicate October to re-working the networking code
+
 # 2018-07-27
 
 ## Justin Schneck
