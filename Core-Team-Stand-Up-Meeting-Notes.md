@@ -1,5 +1,30 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-10-05
+
+## Justin Schneck
+
+* Working on Nerves Hub a lot since ElixirConf
+* Planning on big changes to certificate structure to prep for CRLs
+
+## Greg Mefford
+
+* Mostly just answering questions and looking into a bug with the kiosk system build in Docker
+* Look into not host-mounting the Buildroot download volume because it is now unpacking git repos and causing problems
+* Want to work on getting the USB Gadget stuff updated and working for Zero system - need to figure out a way for it to just work on boot without `nerves_init_gadget`.
+
+## Frank Hunleth
+
+* Really focused lately on new system releases
+* Want to get the BeagleBone PRUs stuff figured out before making that one official
+* New project called [`my_helpers`](https://github.com/fhunleth/my_helpers) to collect every little helper script that's nice to collect. Plan would be to remove Nerves.Runtime.Helpers eventually because it feels like the barrier to adding things there is too high.
+
+## Connor Rigby
+
+* Nonstop on Nerves Hub lately
+* Embedded Elixir post staged and just about ready to go out
+* Working on better support for Scenic drivers with RPi / SPI framebuffer displays
+
 # 2018-08-24
 
 ## Greg Mefford
