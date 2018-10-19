@@ -1,5 +1,29 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-10-19
+
+## Justin Schneck
+
+* Working on a big update to the Nerves Hub CA, restricting path length, better root cert controls
+* CRLs weren't working because we didn't store enough details about the certs as they were generated
+* Pretty much all Erlang now using the [Voltone x509 library](https://github.com/voltone/x509), which is 💯
+
+## Greg Mefford
+
+* Not much Nerves progress lately
+* Lone Star Elixir training coming up
+
+## Frank Hunleth
+
+* Also focused on crypto stuff with the crypto chip for devices
+* Working on Elixir Circuits library updates
+* Working on several releases
+
+## Connor Rigby
+
+* Has a blog post staged about using PRUs on BBB, but waiting for `nerves_system_bbb` v2.0.0 to drop before posting
+* Working on Nerves Hub client stuff, waiting on CA changes to settle and then get things onto real releases instead of GitHub refs
+
 # 2018-10-05
 
 ## Justin Schneck
