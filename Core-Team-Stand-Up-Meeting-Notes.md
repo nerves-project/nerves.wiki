@@ -1,5 +1,31 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-11-02
+
+## Greg Mefford
+
+* Recovering from Gig City Elixir post-conference exhaustion
+* Working on some improvements to the `hello_network` example
+
+## Frank Hunleth
+
+* Baltimore Elixir Meetup planning a PR-meeting where people who show up can work on a PR and get it ready to be merged
+* Working on Elixir Circuits - I2C is starting to look really good, others are basically working well (effectively `elixir_ale` 2.0)
+* They will have Erlang bindings as well and be named stuff like `circuits_spi`, etc.
+* Local makerspace is making Nerves Keys via a Kickstarter ~ January
+
+## Justin Schneck
+
+* Nerves Hub update for all things certificates
+* Support for Nerves Key (compress and decompress certificates)
+* Lone Star training
+* Delegated authentication for devices via Nerves Hub
+
+## Connor Rigby
+
+* Slowly making progress on `nerves_examples`
+* Also slowly working on `nerves_network` and `nerves_wpa_supplicant`
+
 # 2018-10-19
 
 ## Justin Schneck
