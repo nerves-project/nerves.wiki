@@ -1,5 +1,23 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2018-12-28
+
+## Greg Mefford
+* Working on configfs stuff for `rpi0` system
+
+  * [PR #62 for `nerves_system_rpi0`](https://github.com/nerves-project/nerves_system_rpi0/pull/62) is ready for review
+
+    We had a long discussion about what to do. The current plan is to look into making the `rpi0` system have a runtime component that can do some initialization and have Shoehorn pick it up automatically somehow, also look into what we can use from Erlang's startup phases/init process, so we don't add more complexity to Shoehorn)
+
+  * Would like to finalize an initial release of `usb_gadget` - feedback welcome
+  * [PR #32 for `nerves_init_gadget`](https://github.com/nerves-project/nerves_init_gadget/pull/32) is available but currently depends on unreleased `usb_gadget` and includes NIC bonding - need to look into multi-homing for `nerves_network` / `one_dhcpd`
+* Released RC0 of [Blinkchain](https://github.com/GregMefford/blinkchain) (formerly `nerves_neopixel`)
+
+## Frank Hunleth
+
+* Mostly working on Circuits stuff, GPIO is almost ready for initial release
+* Would love to have help working on tools to collect "crash info" after a reboot - It's close but needs some more work
+
 # 2018-11-02
 
 ## Greg Mefford
