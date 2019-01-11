@@ -1,5 +1,24 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-01-11
+
+## Connor Rigby
+
+* Non-stop network stuff, lots of hacks no longer required for `nerves_network`
+
+## Greg Mefford
+
+* Working in new features for Picam (multiple video output resolutions, HDMI preview)
+* Updating / adding some new things to Nerves camera training for Lone Star ElixirConf
+
+## Frank Hunleth
+
+* Neat Nerves Key renders, posted in `#nerves-dev` channel
+* Some prep for Nerves training at Empex LA
+* `rpi_fb_capture` library for grabbing the frame buffer on raspberry pi
+* Working on performance improvements for `nerves_runtime` and `system_registry`
+* Justin also working on training stuff
+
 # 2018-12-28
 
 ## Greg Mefford
