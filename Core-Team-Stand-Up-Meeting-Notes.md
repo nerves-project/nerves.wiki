@@ -1,5 +1,23 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-02-08
+
+## Justin Schneck
+
+* Working on training stuff and related NervesHub features to support it
+* Prepping for Lone Star
+* Getting the Nerves test server working with NervesHub
+* Building a FarmBot! 🎉 
+
+## Greg Mefford
+
+* Prepping for LoneStar training, getting hardware ordered and code updated to latest Nerves
+
+## Connor Rigby
+
+* Prepping talk for Code BEAM
+* Putting together integrated presentation software with Scenic for a fancy Farmbot demo
+
 # 2019-01-11
 
 ## Connor Rigby
