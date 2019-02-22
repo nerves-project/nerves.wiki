@@ -1,5 +1,24 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-02-22
+
+## Greg Mefford
+
+* Mostly working on training updates to Elixir 1.8, Nerves 1.4, Phoenix 1.4
+* Struggling with Cowboy2 closing my Picam MJPEG streams after 60 seconds 😦
+* Got `nerves_examples` updated for Elixir 1.8 and Nerves 1.4
+
+## Frank Hunleth
+
+* Coordinating with Peer for GRiSP v2, to be announced at Code BEAM SF
+* Erlang Ecosystem Foundation and GRiSP v2 board
+
+## Justin Schneck
+
+* Mostly prep work on Nerves Hub / for training
+* Updated client to transition from `phoenix_channel_client` to `phoenix_client`
+* Eliminated device dependency on firmware, so the client say assert what firmware it's running
+
 # 2019-02-08
 
 ## Justin Schneck
