@@ -1,5 +1,13 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-03-08
+
+## Greg Mefford
+
+* Good feedback from people about Lone Star training
+* Started work on profiling the `./upload.sh` process to see why it takes so long over SSH
+* Planning to spend some time following up on little issues with docs, but too busy lately
+
 # 2019-02-22
 
 ## Greg Mefford
