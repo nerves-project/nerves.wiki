@@ -1,5 +1,18 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-04-05
+
+## Connor Rigby
+
+* Working on a re-write of the Custom System docs and hoping to be finished up over the weekend
+
+## Greg Mefford
+
+* Starting to collect repos in the [`elixir-vision`](https://github.com/elixir-vision/) GH org. So far, `picam` and `zbar` are there.
+* Helping Bruce Tate with a prototype of Picam streaming to a Scenic UI on a RPI3 Touch Screen
+* Planning to re-work the User Interface docs to update Phoenix version and clarify some other options for user interfaces that are now available (LiveView, Scenic, etc.)
+* One day of Nerves camera training approved for ElixirConf US (with Todd Resudek, who reached out to me about it) - need to get travel approval still
+
 # 2019-03-08
 
 ## Greg Mefford
