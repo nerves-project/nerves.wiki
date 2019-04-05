@@ -6,6 +6,11 @@ This page is for capturing notes about what was discussed in our core team stand
 
 * Working on a re-write of the Custom System docs and hoping to be finished up over the weekend
 
+## Justin Schneck
+
+* Prepping for ElixirConf EU, ironing out some NervesHub stuff
+* Training also planned for ElixirConf US
+
 ## Greg Mefford
 
 * Starting to collect repos in the [`elixir-vision`](https://github.com/elixir-vision/) GH org. So far, `picam` and `zbar` are there.
