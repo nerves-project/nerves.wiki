@@ -1,5 +1,32 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-04-19
+
+## Frank Hunleth
+
+* Mostly working on Nerves Key stuff (store is up, but not announced broadly yet)
+* Project-managing on Nerves Hub (SmartRent contributing again in a big way! 🎉)
+* New `nerves_network` is shaping up, but currently tuned to internal needs
+* Exciting 
+
+## Greg Mefford
+
+* Working on Picam features for on-screen preview, multiple resolution/encoding outputs
+
+## Connor Rigby
+
+* Working through system doc updates - almost ready for review
+* Trying to fix broken rebar3 compile issues on PC
+* Helping Jon do some great things with Nerves Hub
+
+## Justin Schneck
+
+* Nerves Hub working on user roles, products and orgs features, and billing
+* Trying to reproduce a bug that only happens in training with a bunch of devices on a local network
+* Wanting to work on deployment updates for Nerves Hub (e.g. so deployments can target devices that are running the same version but the device UUID has changed)
+* Need some help looking through logs and stuff for Nerves Hub background jobs
+* Would love to see if there's a free/affordable option for Datadog APM or similar for OSS
+
 # 2019-04-05
 
 ## Connor Rigby
