@@ -1,5 +1,28 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-05-03
+
+## Frank Hunleth
+
+* New networking, policy-based routing
+* It's looking promising, but not sure when it'll be ready to share
+* Better support for multiple interfaces, new kinds of networks outside the core library
+* Working on Elixir Circuits - quickstart firmware for playing around without doing any Nerves setup
+* NervesKey and NervesHub work - need to get the NervesKey provisioning docs fixed up
+
+## Greg Mefford
+
+* Reviewed Connor's custom system docs PR
+* Will look into whether we should also document the option to force system compilation from the project
+* Helping Bruce with Nerves photo booth, but that's kinda paused while working on Code BEAM STO talk
+* Willing to help with a move of the docs to GitBook from HexDocs
+
+## Justin Schneck
+
+* Keeping up with NervesHub stuff
+* Talking with Jon about moving forward on deployments for NervesHub
+* Will be giving a Nerves Hub demo at Craft Conf
+
 # 2019-04-19
 
 ## Frank Hunleth
