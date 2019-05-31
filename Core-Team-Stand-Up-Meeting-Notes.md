@@ -1,5 +1,26 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-05-31
+
+## Connor Rigby
+
+* Mostly working with VintageNet, looking really good so far
+* Working with Jon on some NervesHub things (e.g. remote console)
+* Maybe switch to xterm.js library for better styling and stuff
+
+## Greg Mefford
+
+* Picam 0.4.0 released with preview video rendering to attached screens
+* Wanting to look into how to add a runtime component to systems to allow for USB Gadget config at runtime
+
+## Frank Hunleth
+
+* OTP 22 PR for nerves_system_br, wasn't planning to release until the Buildroot release is out
+* We've fallen behind on Rpi firmware/Linux kernels
+* Updating toolchains to GCC 8.3 instead of GCC 7
+* mDNS needs some updates/maintenance to support multi-home/service advertisement when used with VintageNet
+* Need to work on nerves_init_gadget updates... but do we even need it anymore with VintageNet?
+
 # 2019-05-03
 
 ## Frank Hunleth
