@@ -1,5 +1,26 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-06-14
+
+## Frank Hunleth
+* VintageNet work on AP configuration for start-up config screen
+* Busybox package is now on Hex to compile Busybox as a regular package
+* This allows Busybox packages to be added without customizing the system, opens the path to not including Busybox in the base systems in the future
+* OTP 22 release is almost ready
+* If target is OTP 22 and host Elixir was compiled with OTP 21, it blows up in a bad way at compile time - Justin working with José on it.
+
+## Greg Mefford
+* Catching up on open Issues/PRs (some recent, some stale)
+* Helping with Windows and System Shell issues
+* Updates to `nerves_examples` and User Interfaces docs
+
+## Justin Schneck
+
+* Trying out Elixir 1.9 with built-in releases - some compatibility / effort involved in switching
+* `preferred_cli_target` (really kinda required vs preferred because it can't be overridden in Mix config)
+* Warnings for applications not existing when present in Mix config - splitting out config files in project generator 
+* `nerves_system_br` 1.8.1 or 1.7.3 is required to support Elixir 1.9 releases
+
 # 2019-05-31
 
 ## Connor Rigby
