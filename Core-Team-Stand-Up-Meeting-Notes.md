@@ -1,5 +1,28 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-07-12
+
+## Frank Hunleth
+
+* Helping Justin with Nerves 1.5 release
+* rpi4 working well, still need to try out multi-monitor
+* ramoops logger is cool
+* Need to get back to VintageNet soon - needs to be cleaned up and worked into proper projects, LTE support, etc.
+* LTE needs work in documentation because its hard to set up the magic incantations, managing metered connections 
+
+## Justin Schneck
+
+* Nerves 1.5 release
+* nerves_bootstrap 1.6 release
+* NervesHub on OTP 22 / Elixir 1.9 / Elixir releases
+* Working on getting testing infrastructure into a better place (`preferred_cli_target`, etc.)
+* ex_unit_release library (with Elixir 1.9 releases) to package a test suite into the runtime
+
+## Greg Mefford
+
+* Working on several updates to projects to not build in `priv` anymore
+* Examples updates for latest Nerves
+
 # 2019-06-14
 
 ## Frank Hunleth
