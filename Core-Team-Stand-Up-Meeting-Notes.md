@@ -1,5 +1,12 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-07-25
+
+## Greg Mefford
+
+* Mostly just getting training materials updated for ElixirConf (Elixir 1.9 / OTP 22 / Nerves 1.5)
+* Still haven't played with VintageNet yet, but that's on my TODO list (maybe work on USB Gadget or mDNS support)
+
 # 2019-07-12
 
 ## Frank Hunleth
