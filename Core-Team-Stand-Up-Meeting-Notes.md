@@ -1,5 +1,25 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-09-20
+
+## Justin Schneck
+
+* Lots of travel / cleanup, esp. on kiosk systems (x86 and rpi3 working, hitting issues with rpi4 displays)
+* Getting back to Nerves and NervesHub
+
+
+## Greg Mefford
+
+* Working on trying to support Avnet/Xilinx Ultra96-v2 with a Nerves system
+* So far, just going through the docs/tutorials on building the various components and hello world-type programs
+
+## Frank Hunleth
+
+* Working on updates to various dependencies
+* Haven't done the systems yet because it's a few hours of work, but pretty much ready
+* Doesn't include OTP 22 yet
+* EEF Embedded WG approved - Frank will take the lead
+
 # 2019-07-25
 
 ## Greg Mefford
