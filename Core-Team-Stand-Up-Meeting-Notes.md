@@ -19,6 +19,9 @@ This page is for capturing notes about what was discussed in our core team stand
 * Haven't done the systems yet because it's a few hours of work, but pretty much ready
 * Doesn't include OTP 22 yet
 * EEF Embedded WG approved - Frank will take the lead
+* Major updates coming soon to vintage_net, but there's a bug that's getting in the way
+* Working on reproducible firmware builds - slow progress but still crawling forward
+* Interested in binary patching of firmware updates for NervesHub (very valuable but a lot of work without reproducible builds)
 
 # 2019-07-25
 
