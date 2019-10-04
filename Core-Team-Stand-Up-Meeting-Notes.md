@@ -1,5 +1,28 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-10-04
+
+## Frank Hunleth
+
+* vintage_net is getting really close!
+* Still need static IP for Ethernet
+* vintage_net_wizard  has an issue with being able to temporarily store settings (probably work on next week)
+* nerves_firmware_ssh2 with a simpler interface to the ssh subsystem without needing application configuration
+* Somehow, nerves_init_gadget should go away, when we can address a few gaps
+
+## Justin Schneck
+
+* Integrating more NervesHub at work - good experience!
+* NervesHub billing support
+* Thinking about how to distill the message about Nerves for newcomers
+* Prepping for GigCity
+
+## Greg Mefford
+
+* Not much progress on anything recently - lots of travel and work stuff
+* Still working on getting Xilinx tools all set up and working for better support of FPGA boards with Nerves
+* Keep wanting to get back to supporting WSL with Nerves, but progress is very slow with getting WSL set up
+
 # 2019-09-20
 
 ## Justin Schneck
