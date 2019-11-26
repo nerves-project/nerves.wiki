@@ -1,5 +1,22 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-11-15
+
+## Justin Schneck
+
+* Researching more robust init process (removing dangerous code from Erlang boot scripts, e.g. NIF-loading)
+* Working on options for better dynamic runtime release config
+* Should we split up the `nerves_bootstrap` archive? Sounds like no - there isn't a good reason to do it.
+
+## Frank Hunleth
+
+* Working on rootfs encryption and GPT support into OSS world
+* Then, some more things to finish up with vintage_net / examples / wizard
+
+## Greg Mefford
+
+* Not much time recently to contribute much, but thinking about how we can better manage Q&A with ElixirForum / StackOverflow, etc.
+
 # 2019-10-04
 
 ## Frank Hunleth
