@@ -1,5 +1,30 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2019-12-13
+
+## Justin Schneck
+
+* Updates to new project generator to allow / default to nerves_pack
+* Calculating binary deltas
+
+## Connor Rigby
+
+* Catching up on vintage_net and related changes
+* Planning to have some time until end-of-year to clean up Nerves examples
+* Also looking at RTC support in nerves_time
+
+## Greg Mefford
+
+* Reviewing `vintage_net` and `nerves_pack`
+* Planning to spend some time on updating docs and work with Connor on examples updates
+
+## Frank Hunleth
+
+* EEF proposals e.g. for improving support on Windows, Embedded Elixir showcase site
+* x86 board for use at Smart Rent
+* LTE support into vintage_net, but it's slow going
+* nerves_init_ramfs, e.g. for encrypted filesystem and auto-failback on RPi
+
 # 2019-11-15
 
 ## Justin Schneck
