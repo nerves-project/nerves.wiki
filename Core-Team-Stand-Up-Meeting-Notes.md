@@ -1,5 +1,43 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-01-10
+
+## Justin Schneck
+
+* Helping with initramfs stuff with Frank for automatic fail-back across platforms
+* Started working at Very, so some new work-related research:
+* Starting to focus on LTE stuff for upcoming requirements
+* Researching TPM support on x86 platforms - promising progress on the Linux side of things with TPM stack
+* IBM has a TPM simulator, which is really helpful to avoid burning real hardware
+* New nerves_bootstrap that supports nerves_pack
+* Looking at README vs. Gitbook for guide-based documentation
+* Working on logo / website design updates for Nerves
+* Starting NervesConf 2020 planning - one day, short talks and training workshops interspersed, happy hour with show and tell (rather than lightning talks)
+* Planning to be conjoined with Gig City Elixir conference
+
+## Frank Hunleth
+
+* Working on EEF embedded WG website with showcase, use-cases, and links to Grisp, Nerves, Yocto, etc.
+* Two other proposals in embedded WG:
+  * Binary packages in Hex, similar to Pypy
+  * Reduce BEAM boot time, maybe by loading all the BEAM files in memory, snapshot to disk cache for faster boot next time
+* nerves_examples - started pushing stats from CI, totally changed opinions on what should be in there. Now feeling like it would be great to include whatever people want like Scenic and LiveView, Kiosk for example.
+* Worth the maintenance burden based on the stats we can collect and having working starter projects.
+* nerves_init_ramfs - originally intended to support encrypted rootfs, but also support generic auto-failback across rpi and x86
+* Connor is working on nerves_time support for realtime clocks
+
+## Greg Mefford
+
+* Not much of anything lately - focusing on upcoming talks about OpenTelemetry
+
+## Jon Carstens
+
+* Nerves Hub Device - Justin's main concern was really on the naming of the package, but pretty much fine integrating the code.
+* Nerves Hub Link might be a better name
+* vintage_net_wizard progress: now uses captive portal, some tweaks for better introspection, troubleshooting
+* Some issues with not being able to load JavaScript
+* There's an example for the wifi wizard
+
 # 2019-12-13
 
 ## Justin Schneck
