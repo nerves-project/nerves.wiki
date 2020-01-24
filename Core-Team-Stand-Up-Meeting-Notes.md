@@ -1,5 +1,25 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-01-24
+
+## Connor Rigby
+
+* Full speed ahead on NervesTime. (no blocks)
+
+## Frank Hunleth
+
+* automatic failback on X86
+* UpBoard and OnLogic firmware loaders
+* possible non-backwards compatible change to `nerves_system_x86_64` because of MBR to GPT
+* started work on a long-term pluggable firmware loader
+* progressing EEF proposals 
+
+## Jon Carstens
+
+* VintageNet releases
+* VintageNetWizard releases
+* NervesPack releases
+
 # 2020-01-10
 
 ## Justin Schneck
