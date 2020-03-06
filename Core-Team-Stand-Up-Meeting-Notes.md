@@ -1,5 +1,31 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-03-06
+
+## Justin Schneck
+
+* Nerves updates to support Elixir 1.10
+* Elixir 1.10 has ability to apply config via releases.exs without reboot, but really bad idea to promote
+* Dropping support for OTP < 21, Elixir < 1.7
+* NIF on_load failures can make even Shoehorn get into a crash loop
+
+## Greg Mefford
+
+* Nothing meaningful to report
+
+## Jon Carstens
+
+* Working on nerves_pack - removing wizard and GPIO to not have to deal with optional deps
+* Shoehorn MFA isn't supervised in the same way, was intended to easily fire off a task
+* Justin has a proposal for a different strategy for the future of Shoehorn - needs feedback/iteration
+* Found some mDNS issues when querying from one Nerves device to another, e.g. EPMD
+
+## Connor Rigby
+
+* Erlang distribution is great for development but not a good default for production
+* Good to have it in nerves_pack as an option
+* Made nerves_time work with a couple of RTCs from runtime more easily
+
 # 2020-01-24
 
 ## Connor Rigby
