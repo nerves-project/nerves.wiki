@@ -1,5 +1,40 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-03-20
+
+## Frank Hunleth
+
+* Nerves 1.6 released with support for Elixir 1.10
+* Lots of mobile/LTE networking work completed in `vintage_net_mobile`
+  * Looking to see if required system components are small enough to be included in all official systems to reduce need for custom system to use mobile networking
+
+## Justin Schneck
+
+* Fixing Nerves 1.6 [failure for `nerves_system_rpi4`](https://github.com/nerves-project/nerves_system_rpi4/issues/30). Hoping to fix before bigger public announcements of Nerves 1.6
+* Lots of work with Beagle Bones lately
+* Been reviewing ideas for Erlang distribution in Nerves
+* Hoping to drive forward `mDNS` work that can be used for Nerves <-> Nerves communication in Erlang distribution.
+
+## Jon Carstens
+
+* Experimenting with ideas on managing SSH on Nerves devices differently and allow runtime manipulation.
+* working on auto revert with rpi systems
+* working on getting [`RamoopsLogger`](https://github.com/smartrent/ramoops_logger) logging to work with x86 systems. (Hoping to add [`RamoopsLogger`](https://github.com/smartrent/ramoops_logger) as part of the project generator)
+
+## Todd Resudek
+
+* Changed project generator to use `nerves_pack` by default. Removed `nerves_init_gadget`
+* Updated docs to reference `nerves_pack` instead of `nerves_init_gadget`
+* Planning to work on branding redesign of `vintage_net_wizard`
+
+## Greg Mefford
+
+* Unable to attend
+
+## Connor Rigby
+
+* Unable to attend
+
 # 2020-03-06
 
 ## Justin Schneck
