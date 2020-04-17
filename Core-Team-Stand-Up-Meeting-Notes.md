@@ -1,5 +1,25 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-04-17
+
+## Frank Hunleth
+* Finishing xdelta in firmware updates
+* VintageNet mesh (with Connor) experiments are progressing
+* Planned updates to VintageNet and fwup
+
+## Justin Schneck
+* NervesHubLink changes
+  * separating update and fwup logic code from channel to share with NervesHubLinkHTTP
+  * resuming failed downloads
+* vetting ideas for JITR support in NervesHub
+* Looking to improve remote console experience in NervesHub
+
+## Jon Carstens
+* fixed `mix firmware` to compile custom local systems if not yet compiled
+* continued experimentation with SSH management in Nerves
+* documentation updates to `mix firmware` and NervesHub channels
+* continuing to work on auto revert with rpi systems
+
 # 2020-03-20
 
 ## Frank Hunleth
