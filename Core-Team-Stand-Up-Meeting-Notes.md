@@ -1,5 +1,28 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-05-01
+
+## Frank Hunleth
+* New fwup version to detect corrupted SD cards earlier
+* Mobile/vintage_net mesh networking - working on better support for multiple networks of the same type
+* vintage_net users would be able to turn on predictable naming similar to what systemd does (details TBD)
+
+## Justin Schneck
+* Nerves Hub indexing fixes
+* Fiddling with vintage_net_mobile (Frank is working on breaking changes for USB polling)
+* Hoping to get back to delta update stuff soon
+
+## Jon Carstens
+* Documentation fixes for channel API on Nerves Hub
+* Helping out when people need it
+* Some work on auto-revert on rpi, but then started over with initramfs
+
+## Connor Rigby
+* Working on mesh/bridge networking and deterministic ifnames (shouldn't be hard, just tedious)
+
+## Greg Mefford
+* Catching back up on stuff after being slammed with life and work for a while
+
 # 2020-04-17
 
 ## Frank Hunleth
