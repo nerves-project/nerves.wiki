@@ -1,8 +1,34 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-05-15
+
+## Justin Schneck / Greg Mefford
+
+* Feeling a bit burnt out and not making progress on much of anything
+
+## Jon Carstens
+
+* Working example of nerves_initramfs for auto-failback on Raspberry Pi (requires a change to nerves_runtime)
+* Nerves Hub link work proof-of-concept, with some clean-up from Frank
+* Started working on Nerves Hub console
+* Really want to push forward Nerves SSH - will call it nerves_ssh so we're clear what it's for
+
+## Frank Hunleth
+
+* We have some OpenCollective budget
+* Greg will look to see if there are affordable options for self-serve swag-shipping to contributors or something
+* Systems with OTP 23 need some RC testing
+* Buildroot updates QT versions that eliminate patches needed for kiosk mode
+* OTP 23 has binary size built in! 🚀 🎉 
+* Maybe advertise EPMD with mDNS for easier Erlang distribution for development
+* SSH agent to support SSH push without the upload script
+* Still working with Connor on predictable network names in vintage_net
+
+
 # 2020-05-01
 
 ## Frank Hunleth
+
 * New fwup version to detect corrupted SD cards earlier
 * Mobile/vintage_net mesh networking - working on better support for multiple networks of the same type
 * vintage_net users would be able to turn on predictable naming similar to what systemd does (details TBD)
