@@ -1,5 +1,34 @@
 This page is for capturing notes about what was discussed in our core team stand-up meetings, in reverse-chronological order.
 
+# 2020-06-12
+
+## Connor Rigby
+
+* WiFi Mesh networking is getting close, but not particularly easy to set up (esp. on BBB/GW)
+* Needs deterministic ethernet naming feature on RPi, which is really tricky
+
+## Jon Carstens
+
+* Working with Frank on `nerves_ssh`
+* Pushing `nerves_initramfs` forward
+* Trying out an idea with challenges in the Nerves Meetup
+
+## Greg Mefford
+
+* Looking more into Printfection / Sendoso / etc.
+
+## Justin Schneck
+
+* Obsessed with getting Beaglebone display driver working
+* Trying to put together a talk for ElixirConf EU
+
+## Frank Hunleth
+
+* `nerves_ssh` stuff, reviewing lots of old code there
+* It's getting really close, will replace the SSH code in `nerves_pack`
+* `nerves_pack` is becoming mostly a wrapper + docs, which was the intention
+* `nerves_firmware_ssh` functionality not included - it's a subsystem spec to pull in separately
+
 # 2020-05-15
 
 ## Justin Schneck / Greg Mefford
